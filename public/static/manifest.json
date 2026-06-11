@@ -1,0 +1,19 @@
+{
+  "name": "SCHOOL MANAGER MG — Gestion Scolaire Premium",
+  "short_name": "School Manager MG",
+  "description": "Application de gestion scolaire Premium - RAMAH CORPORATION",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e40af",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/static/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
